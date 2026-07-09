@@ -71,8 +71,7 @@ In these areas with polluted environments and ineffective waste management, abdo
  
   
 <h2>Team Members</h2> 
-<a href="https://github.com/mihika-shrivastava/garbage-detection/graphs/contributors">
-  <!--img src="https://contributors-img.web.app/image?repo=mihika-shrivastava/garbage-detection" /-->
+
   <img src= "https://avatars.githubusercontent.com/u/59635299?v=4" width="40" height="40">
   <img src= "https://avatars.githubusercontent.com/u/59409466?v=4" width="40" height="40">
   <img src= "https://avatars.githubusercontent.com/u/85937991?v=4" width="40" height="40">
@@ -81,16 +80,11 @@ In these areas with polluted environments and ineffective waste management, abdo
   
   
   
-</a>
+
 <br>
-Mihika Shrivastava (mihikashri@gmail.com)
+MANOJKUMAR MJ (manojkumarmjp2006@gmail.com)
 <br> 
-Gomathi Raveendran
-<br>
-Kaaviya Ramesh (kaaviya151gr8@gmail.com)
-<br>
-Swetha Manukonda (smanukonda0@gmail.com)
-<br>
+
   
   
   
